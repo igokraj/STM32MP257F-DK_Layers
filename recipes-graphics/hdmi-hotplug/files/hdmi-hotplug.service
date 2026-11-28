@@ -1,0 +1,6 @@
+[Unit]
+Description=Restart Weston after HDMI connect
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/hdmi-hotplug.sh
