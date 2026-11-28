@@ -1,0 +1,17 @@
+[Unit]
+Description=STM32 GUI panel
+After=weston-graphical-session.service
+PartOf=weston-graphical-session.service
+
+[Service]
+Environment=XDG_RUNTIME_DIR=/run/user/1000
+Environment=WAYLAND_DISPLAY=wayland-0
+Environment=SDL_VIDEODRIVER=wayland
+ExecStartPre=/bin/sh -c "while [ ! -S /run/user/1000/wayland-0 ]; do sleep 0.5; done"
+ExecStartPre=/bin/sleep 3
+ExecStart=/usr/bin/stm32-gui
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=weston-graphical-session.service
