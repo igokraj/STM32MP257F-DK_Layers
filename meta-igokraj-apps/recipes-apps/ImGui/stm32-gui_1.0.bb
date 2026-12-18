@@ -6,7 +6,7 @@ SRC_URI = "file://STM32MP257F_GUI/ \
 
 S = "${WORKDIR}/STM32MP257F_GUI"
 
-DEPENDS = "libsdl2 mosquitto virtual/libgles2 virtual/egl"
+DEPENDS = "libsdl2 mosquitto nlohmann-json virtual/libgles2 virtual/egl"
 RDEPENDS:${PN} = "mosquitto"
 SYSTEMD_SERVICE:${PN} = "stm32-gui.service"
 SYSTEMD_AUTO_ENABLE = "enable"

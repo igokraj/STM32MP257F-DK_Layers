@@ -1,5 +1,10 @@
-Custom Yocto layer for the STM32MP257F-DK board (OpenSTLinux, Scarthgap).
+STM32MP257F-DK_Layers
 
-The goal of this layer is to provide three MQTT brokers (Mosquitto, NanoMQ, FlashMQ) for the board.
+Custom Yocto layers for the STM32MP257F-DK board (OpenSTLinux, Scarthgap).
+The board works as a standalone MQTT hub for ESP32 sensor nodes.
+
+- meta-igokraj-bsp:  kernel and HDMI hotplug changes for the board
+- meta-igokraj-mqtt: Mosquitto, NanoMQ and FlashMQ with TLS and password auth
+- meta-igokraj-apps: GUI panel application started at boot
 
 *** WORK IN PROGRESS ***
