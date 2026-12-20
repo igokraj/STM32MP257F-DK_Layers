@@ -1,10 +1,13 @@
 SUMMARY = "my ImGui app"
 LICENSE = "CLOSED"
 
-SRC_URI = "file://STM32MP257F_GUI/ \
-           file://stm32-gui.service"
+SRC_URI = "git://github.com/igokraj/ImGui_MQTT_STM32MP257F-DK_GUI.git;protocol=https;branch=scarthgap"
+SRC_URI += "file://stm32-gui.service"
 
-S = "${WORKDIR}/STM32MP257F_GUI"
+# Commit
+SRCREV = "db61f165e410a43168b4af53605fd55cd5dfbf86"
+
+S = "${WORKDIR}/git"
 
 DEPENDS = "libsdl2 mosquitto nlohmann-json virtual/libgles2 virtual/egl"
 RDEPENDS:${PN} = "mosquitto"
